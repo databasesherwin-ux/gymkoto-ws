@@ -1,0 +1,10 @@
+{
+  "name": "gymkoto-ws",
+  "main": "index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "durable_objects": { "bindings": [{ "name": "DEVICE", "class_name": "DeviceSocket" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["DeviceSocket"] }],
+  "services": [{ "binding": "MAIN", "service": "gymkoto" }]
+}
